@@ -51,12 +51,12 @@ const AttendanceChart = () => {
 return (
   <div className="min-h-screen pt-20 bg-gradient-to-b from-black via-gray-950 to-purple-950 text-white px-6">
 
-    {/* ===== Page Heading ===== */}
+    {/* Page Heading */}
     <h1 className="text-2xl md:text-3xl font-bold text-center text-purple-400 mb-6 tracking-wide">
       Attendance Dashboard
     </h1>
 
-    {/* ===== Today's Attendance ===== */}
+    {/* Today's Attendance */}
     <div className="max-w-3xl mx-auto mb-6 bg-gray-900/70 border border-purple-700 rounded-xl p-4 shadow-md">
       <div className="flex justify-between items-center text-sm">
         
@@ -84,7 +84,7 @@ return (
       </div>
     </div>
 
-    {/* ===== Month Navigation ===== */}
+    {/* Month Navigation */}
     <div className="flex justify-center items-center gap-6 mb-6">
       <button
         onClick={goToPreviousMonth}
@@ -106,7 +106,7 @@ return (
       </button>
     </div>
 
-    {/* ===== Compact Calendar ===== */}
+    {/* Compact Calendar */}
     <div className="max-w-3xl mx-auto bg-gray-900/70 border border-purple-800 rounded-xl p-4 shadow-lg">
 
       {/* Weekdays */}
