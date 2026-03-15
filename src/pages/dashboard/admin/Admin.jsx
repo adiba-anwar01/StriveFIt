@@ -63,7 +63,7 @@ const Admin = () => {
     }
   };
 
-  // ===== Dashboard Summary Calculations =====
+  // Dashboard Summary Calculations 
   const totalUsers = users.length;
   const totalPresent = users.filter(
     (u) => attendance[u.id]?.[today] === "Present",
@@ -74,12 +74,12 @@ const Admin = () => {
 
   return (
     <div className="min-h-screen mt-10 bg-gradient-to-b from-[#18181F] via-[#1c1330] to-[#1e0f38] text-white p-6 sm:p-10">
-      {/* ===== Header ===== */}
+      {/* Header */}
       <h1 className="text-3xl sm:text-4xl text-center text-[#C4B5FD] font-extrabold mb-8">
         Admin Panel - Daily Attendance
       </h1>
 
-      {/* ===== Summary Cards ===== */}
+      {/* Summary Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-6xl mx-auto mb-8">
         <div className="bg-gradient-to-r from-[#7C3AED]/50 to-[#C4B5FD]/20 rounded-xl p-5 shadow-md flex items-center gap-3 hover:shadow-[#7C3AED]/60 transition">
           <FaUsers className="text-[#C4B5FD] w-8 h-8" />
@@ -108,7 +108,7 @@ const Admin = () => {
         </div>
       </div>
 
-      {/* ===== User Attendance Grid ===== */}
+      {/* User Attendance Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
         {users.map((user) => {
           const userAttendance = attendance[user.id] || {};
