@@ -1,7 +1,4 @@
-// ======================================
 // Profile.jsx (Tailwind Version)
-// ======================================
-
 import { useEffect, useState } from "react";
 import {
   FaEdit,
@@ -27,7 +24,7 @@ import { useAuth } from "../../context/UserContext";
 const Profile = () => {
   const { user } = useAuth();
 
-  // ================= STATE =================
+  // STATE
   const [open, setOpen] = useState(false);
   const [userData, setUserData] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -46,7 +43,7 @@ const Profile = () => {
     photoURL: "",
   });
 
-  // ================= FETCH USER =================
+  // FETCH USER 
   const fetchUser = async () => {
     try {
       const refDoc = doc(db, "users", user.uid);
@@ -64,7 +61,7 @@ const Profile = () => {
     }
   };
 
-  // ================= CLOUDINARY UPLOAD =================
+  // CLOUDINARY UPLOAD 
   const uploadImage = async (file) => {
     const data = new FormData();
     data.append("file", file);
@@ -81,7 +78,7 @@ const Profile = () => {
     return result.secure_url;
   };
 
-  // ================= REAUTH =================
+  // REAUTH 
   const reauthenticate = async () => {
     const credential = EmailAuthProvider.credential(
       user.email,
@@ -90,7 +87,7 @@ const Profile = () => {
     return await reauthenticateWithCredential(user, credential);
   };
 
-  // ================= UPDATE PROFILE =================
+  // UPDATE PROFILE 
   const handleUpdate = async () => {
     setUpdating(true);
 
@@ -142,7 +139,7 @@ const Profile = () => {
     if (user) fetchUser();
   }, [user]);
 
-  // ================= LOADING =================
+  // LOADING 
   if (loading)
     return (
       <div className="flex justify-center items-center h-screen bg-black">
@@ -153,7 +150,7 @@ const Profile = () => {
   return (
     <div className="min-h-screen mt-10 bg-gradient-to-b from-black via-gray-950 to-purple-950 text-white flex items-center justify-center p-4">
       
-      {/* ================= PROFILE CARD ================= */}
+      {/* PROFILE CARD */}
       <div className="relative w-full max-w-2xl bg-gray-900/70 border border-purple-800 rounded-2xl shadow-2xl overflow-hidden">
 
         <div className="h-20 bg-gradient-to-r from-purple-700 to-indigo-600"></div>
@@ -191,7 +188,7 @@ const Profile = () => {
         </div>
       </div>
 
-      {/* ================= RIGHT SIDE DRAWER ================= */}
+      {/* RIGHT SIDE DRAWER */}
       {open && (
         <div className="fixed inset-0 z-50">
 
@@ -298,7 +295,7 @@ const Profile = () => {
   );
 };
 
-// ================= REUSABLE COMPONENTS =================
+// REUSABLE COMPONENTS 
 const InfoCard = ({ icon, label, value }) => (
   <div className="bg-gray-800/70 border border-purple-800 rounded-lg p-4 flex items-center gap-3">
     <span className="text-purple-400 text-lg">{icon}</span>
