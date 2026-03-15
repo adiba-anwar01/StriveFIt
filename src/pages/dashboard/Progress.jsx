@@ -168,7 +168,7 @@ const Progress = () => {
       ) : (
         <div className="max-w-7xl mx-auto space-y-12">
 
-          {/* ================= GOALS SECTION ================= */}
+          {/* GOALS SECTION */}
           <div className="bg-gray-900 border border-purple-700 p-6 rounded-xl max-w-2xl mx-auto">
             <h2 className="text-2xl font-bold text-purple-400 mb-6 text-center">
               Add New Goal
@@ -247,7 +247,7 @@ const Progress = () => {
             </ul>
           </div>
 
-          {/* ================= CALCULATOR + CHART (SAME ROW) ================= */}
+          {/* CALCULATOR + CHART (SAME ROW) */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
 
             {/* LEFT SIDE - CALCULATOR */}
@@ -321,7 +321,7 @@ const Progress = () => {
 
           </div>
 
-          {/* ================= PROGRESS HISTORY ================= */}
+          {/* PROGRESS HISTORY */}
           <div className="bg-gray-900 border border-purple-700 p-6 rounded-xl overflow-x-auto">
             <h2 className="text-2xl font-bold text-purple-400 mb-6 text-center">
               Progress History
