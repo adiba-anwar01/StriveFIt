@@ -212,3 +212,8 @@ Thoughtful contributions, improvements, and feedback are always welcome.
 > Crafted with passion by **Adiba**, focusing on building **scalable, interactive, and user-friendly web applications**.  
 
 ⚡ **StriveFit** — **track your fitness today, achieve your goals tomorrow, and grow stronger every step of the way!**
+
+## 📄 License
+
+This project is licensed under the MIT License.  
+See the LICENSE file for more information.
